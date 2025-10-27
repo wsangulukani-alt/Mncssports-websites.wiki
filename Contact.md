@@ -1,9 +1,9 @@
 # Contact Us
 
-Reach out to the Malawi National Council of Sports:
+Reach out to the /kamuzu institute for Sports/Malawi National Council of Sports:
 
-- **Address:** [Insert Address Here]  
-- **Phone:** [Insert Phone Number]  
+- **Address:** [P.o BOX 30007]  
+- **Phone:** [265 996 445 161]  
 - **Email:** info@mncs.org  
 - **Website:** [https://wsangulukani-alt.github.io/Mncssports-websites/](https://wsangulukani-alt.github.io/Mncssports-websites/)
 
