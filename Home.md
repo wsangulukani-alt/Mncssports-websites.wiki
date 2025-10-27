@@ -9,4 +9,4 @@ Here you’ll find information about our organization, sports programs, news, pu
 - [News & Updates](News-Updates)
 - [Publications](Publications)
 - [Contact](Contact)
-he Mncssports-websites wiki!
+The Mncssports-websites wiki!
