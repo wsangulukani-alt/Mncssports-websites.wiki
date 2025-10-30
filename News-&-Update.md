@@ -26,5 +26,4 @@ The team has now joined Morocco, Zambia, Tanzania, Algeria, Nigeria, Ghana, Burk
 Share this:![alt](url)https://malawi24.com/wp-content/uploads/2025/10/IMG-20251029-WA0003-720x400.jpg
 ![IMG-20251029-WA0003-720x400](https://github.com/user-attachments/assets/365f4b1d-395e-401e-8b29-9e6b7bcada76)
 https://scontent.cdninstagram.com/v/t39.30808-6/571412383_1248333330654951_1807795002594733745_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=Mzc1Mzg3OTk0NzEzNjgzNjUxOQ%3D%3D.3-ccb1-7&ccb=1-7&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE1MDB4MTUwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=xqUM6_hb2j8Q7kNvwETURbg&_nc_oc=Adnb23jYwSPia713qSDMbPCRP0psvzsGZn0LCLxqwMbN4gpHrEDvYW_xOCdBSJPz8-Q&_nc_ad=z-m&_nc_cid=3099&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=L9a81tMHU3GNlNshSj1SvQ&oh=00_AffbTvshfc8w4ToutGZovEKN627BGbH-2T1YPtgzmuUXEQ&oe=6908FD5B
-![scorchers](https://github.com/user-attachments/assets/f0a45493-1049-4198-8ee9-e5093d43be75)
 ![scorchers](https://github.com/user-attachments/assets/baad0961-378e-4381-805c-40906dbe0934)
